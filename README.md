@@ -1,21 +1,11 @@
 <div align="center">
   <img src="./assets/ripan-anime-stable-loop.gif" alt="Ripan — autumn anime study scene with gently falling maple leaves" width="100%" />
-
-  <br /><br />
-
+  <br />
   <img src="https://komarev.com/ghpvc/?username=Ripanrz&label=Profile%20Views&color=123A63&style=flat-square" alt="Profile views" />
-
-  <br /><br />
-
-  <a href="mailto:ripanrediansyah@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/ripan-ripan/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/ripanrz/">
-    <img src="https://img.shields.io/badge/Instagram-@ripanrz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
+  <br />
+  <a href="mailto:ripanrediansyah@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/ripan-ripan/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/ripanrz/"><img src="https://img.shields.io/badge/Instagram-@ripanrz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </div>
 
 ---
