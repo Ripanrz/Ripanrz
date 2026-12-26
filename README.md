@@ -30,30 +30,30 @@ Saya tertarik mengerjakan engineering problems secara end-to-end: memahami kebut
 
 <!-- LATEST-PROJECTS:START -->
 
+### [ripanlab](https://github.com/Ripanrz/ripanlab)
+
+No description provided.
+
+**Tech:** TypeScript  
+**Last push:** 2026-12-26
+
+---
+
+### [EnergiFlow](https://github.com/Ripanrz/EnergiFlow)
+
+EnergiFlow energy operations and asset management portal
+
+**Tech:** TypeScript  
+**Last push:** 2026-12-26
+
+---
+
 ### [AURA_Footwear](https://github.com/Ripanrz/AURA_Footwear)
 
 AURA Footwear: A premium, full-stack e-commerce prototype featuring a modern minimalist editorial design that blends heritage craftsmanship with kinetic performance, complete with a product catalog, shopping cart, REST API, and simulated checkout.
 
 **Tech:** TypeScript  
 **Last push:** 2026-12-24
-
----
-
-### [StructuraRAG](https://github.com/Ripanrz/StructuraRAG)
-
-StructuraRAG is a PDF-first preprocessing tool for RAG pipelines. It extracts text, tables, and images, preserves document hierarchy and reading order, and generates structured DOCX/DSL outputs through deterministic parsing with optional AI assistance.
-
-**Tech:** Python  
-**Last push:** 2026-12-08
-
----
-
-### [secure-tiny](https://github.com/Ripanrz/secure-tiny)
-
-Modular SystemVerilog IP core for NIST Ascon-AEAD128 with a fail-closed plaintext-release guard. Includes RTL, KAT-based testbenches, reproducible simulation scripts, and Cyclone V build evidence.
-
-**Tech:** SystemVerilog · ascon · ascon-aead128 · authenticated-encryption · cryptography · cyclone-v  
-**Last push:** 2026-11-09
 
 <!-- LATEST-PROJECTS:END -->
 
