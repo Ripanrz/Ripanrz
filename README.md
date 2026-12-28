@@ -30,15 +30,6 @@ Saya tertarik mengerjakan engineering problems secara end-to-end: memahami kebut
 
 <!-- LATEST-PROJECTS:START -->
 
-### [ripanlab](https://github.com/Ripanrz/ripanlab)
-
-No description provided.
-
-**Tech:** TypeScript  
-**Last push:** 2026-12-26
-
----
-
 ### [EnergiFlow](https://github.com/Ripanrz/EnergiFlow)
 
 EnergiFlow energy operations and asset management portal
@@ -54,6 +45,15 @@ AURA Footwear: A premium, full-stack e-commerce prototype featuring a modern min
 
 **Tech:** TypeScript  
 **Last push:** 2026-12-24
+
+---
+
+### [StructuraRAG](https://github.com/Ripanrz/StructuraRAG)
+
+StructuraRAG is a PDF-first preprocessing tool for RAG pipelines. It extracts text, tables, and images, preserves document hierarchy and reading order, and generates structured DOCX/DSL outputs through deterministic parsing with optional AI assistance.
+
+**Tech:** Python  
+**Last push:** 2026-12-08
 
 <!-- LATEST-PROJECTS:END -->
 
