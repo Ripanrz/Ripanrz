@@ -30,9 +30,18 @@ Saya tertarik mengerjakan engineering problems secara end-to-end: memahami kebut
 
 <!-- LATEST-PROJECTS:START -->
 
+### [NusaPermit](https://github.com/Ripanrz/NusaPermit)
+
+NusaPermit is a lightweight, local-first web application prototype for managing work authorization, contractor records, safety readiness checklists, approval workflows, and an auditable activity history in industrial facilities.
+
+**Tech:** Python  
+**Last push:** 2026-12-29
+
+---
+
 ### [EnergiFlow](https://github.com/Ripanrz/EnergiFlow)
 
-EnergiFlow energy operations and asset management portal
+EnergiFlow is an operational platform for asset inventory, field inspection, work order follow-up, and audit trails in the downstream oil, gas, and energy sector.
 
 **Tech:** TypeScript  
 **Last push:** 2026-12-28
@@ -45,15 +54,6 @@ StructuraRAG is a PDF-first preprocessing tool for RAG pipelines. It extracts te
 
 **Tech:** Python  
 **Last push:** 2026-12-28
-
----
-
-### [AURA_Footwear](https://github.com/Ripanrz/AURA_Footwear)
-
-AURA Footwear: A premium, full-stack e-commerce prototype featuring a modern minimalist editorial design that blends heritage craftsmanship with kinetic performance, complete with a product catalog, shopping cart, REST API, and simulated checkout.
-
-**Tech:** TypeScript  
-**Last push:** 2026-12-24
 
 <!-- LATEST-PROJECTS:END -->
 
